@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+</head>
+<body bgcolor="lightblue">
+    <center>
+     <h2>Employee Management system</h2>
+     <form action="/submit-employee" method="post" >
+        <table border="1" cellspacing="0" cellpadding="5" bgcolor="pink">
+            <tr>
+                <th><label for="employee">Employee ID:</label></th>
+                <td><input type="text" id="employeeid" name="employeeid" placeholder="Enter Employee Id" required></td>
+            </tr>
+
+            <tr>
+                <th><label for="Name">Name:</label></th>
+                <td><input type="text" id="name" name="name" placeholder="Enter Full Name" required></td>
+            </tr>
+
+            <tr>
+                <th><label for="email">Email:</label></th>
+                <td><input type="email" id="email" name="Email" placeholder="Enter Email" required></td>
+            </tr>
+
+            <tr>
+                <th><label for="Password">Password</label></th>
+                <td><input type="password" id="password" name="password" placeholder="Enter Password" required></td>
+            </tr>
+
+            <tr>
+                <th><label for="address">Address</label></th>
+                <td><textarea name="address" id="address" rows="3" placeholder="Enter Address" required></textarea></td>
+            </tr>
+
+            <tr>
+                <th>Gender</th>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label><br>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label><br>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </td>
+            </tr>
+
+            <tr>
+                <th><label for="city">City:</label></th>
+           
+            <td>
+                <select  id="city" name="city" required>
+                <option value="">--Select City--</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Banglore">Banglore</option>
+                <option value="Patna">Patna</option>
+                <option value="Chennai">Chennai</option>
+                </select>
+            </td>
+             </tr>
+
+             <tr>
+                <th><label for="qualification">Qualification</label></th>
+                <td><input type="text" id="qualification" name="qualification" placeholder="Enter Qualification" required></td>
+             </tr>
+        </table>
+        <br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+     </form>
+    </center>
+
+</body>
+</html>
